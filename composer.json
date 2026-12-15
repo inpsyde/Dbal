@@ -44,7 +44,7 @@
         "phpstan/phpstan-phpunit": "^2.0.4",
         "swissspidy/phpstan-no-private": "^v1.0.0",
         "roots/wordpress": ">=7.0",
-        "syde/wp-phpunit-integration": "^0.4"
+        "syde/wp-phpunit-integration": "^0.4 || ^0.5"
     },
     "autoload": {
         "psr-4": {
