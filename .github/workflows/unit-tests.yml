@@ -41,7 +41,7 @@ jobs:
                     composer remove syde/phpcs inpsyde/wp-stubs-versions --dev --no-update
 
             -   name: Install Composer Dependencies
-                uses: ramsey/composer-install@v3
+                uses: ramsey/composer-install@v4
                 env:
                     COMPOSER_AUTH: ${{ secrets.PACKAGIST_AUTH_JSON }}
 
